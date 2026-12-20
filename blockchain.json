@@ -1,0 +1,48 @@
+[
+    {
+        "index": 0,
+        "timestamp": "2026-12-20T13:12:00",
+        "transactions": [
+            "reward (generated) -> Miner1: 50",
+            "Danial >> Nurali 10",
+            "Danial -> Merey: 5",
+            "Merey -> Nurali: 3"
+        ],
+        "previous_hash": "0",
+        "merkle_root": "d396b44f27c1e75610e3bfc29250c6328ab5ea286989dac94d980885c49a2580",
+        "miner": "Miner1",
+        "nonce": 493,
+        "difficulty": 2,
+        "block_hash": "00158a351d1831df2dae59bdaa427784028cc9ae12a9bddf57d8bbd03268f2ad"
+    },
+    {
+        "index": 1,
+        "timestamp": "2026-12-20T13:15:16",
+        "transactions": [
+            "reward (generated) -> Miner1: 50",
+            "Nurali -> Danial: 7",
+            "Merey -> Danial: 2"
+        ],
+        "previous_hash": "00158a351d1831df2dae59bdaa427784028cc9ae12a9bddf57d8bbd03268f2ad",
+        "merkle_root": "588e43c4adc2fe126c3ba3dd46c9c65d95cd8798f9da018efeba27705605a770",
+        "miner": "Miner1",
+        "nonce": 188,
+        "difficulty": 2,
+        "block_hash": "009ea5b44c5857e5323d63c39ce6944e21cfb40d082819b795dd197a5c197252"
+    },
+    {
+        "index": 2,
+        "timestamp": "2026-12-20T13:16:57",
+        "transactions": [
+            "reward (generated) -> Miner1: 50",
+            "Danial -> Merey: 4",
+            "Nurali -> Merey: 6"
+        ],
+        "previous_hash": "009ea5b44c5857e5323d63c39ce6944e21cfb40d082819b795dd197a5c197252",
+        "merkle_root": "3f437f221df3d4e36d4eb4666b45792c6d02002c852bdc48ad95b8150d87bdaa",
+        "miner": "Miner1",
+        "nonce": 128,
+        "difficulty": 2,
+        "block_hash": "0052fda2c5de82b29fe19ddcfe966ed8c82042f12eb231ed7d1de2bd607853a2"
+    }
+]
